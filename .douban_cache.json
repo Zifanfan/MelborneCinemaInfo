@@ -8062,5 +8062,41 @@
     "url": "https://movie.douban.com/subject/1300116/",
     "title_cn": "乱点鸳鸯谱",
     "hot_comment": ""
+  },
+  "shakespeare in love": {
+    "score": 7.3,
+    "url": "https://movie.douban.com/subject/1300220/",
+    "title_cn": "莎翁情史",
+    "hot_comment": ""
+  },
+  "the lizzie mcguire movie": {
+    "score": 6.8,
+    "url": "https://movie.douban.com/subject/1298297/",
+    "title_cn": "莉琪的异想世界",
+    "hot_comment": ""
+  },
+  "cancelled": {
+    "score": 9.3,
+    "url": "https://movie.douban.com/subject/36651114/",
+    "title_cn": "道格拉斯被取消了",
+    "hot_comment": ""
+  },
+  "ghost world": {
+    "score": 7.9,
+    "url": "https://movie.douban.com/subject/1304868/",
+    "title_cn": "幽灵世界",
+    "hot_comment": ""
+  },
+  "ray gunn": {
+    "score": null,
+    "url": "https://movie.douban.com/subject/35807331/",
+    "title_cn": "雷·古恩：黑暗星城",
+    "hot_comment": ""
+  },
+  "young mr lincoln": {
+    "score": 7.5,
+    "url": "https://movie.douban.com/subject/1293499/",
+    "title_cn": "青年林肯",
+    "hot_comment": ""
   }
 }
