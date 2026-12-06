@@ -6462,5 +6462,45 @@
     "recommendation_en": "▸ Alejandro Jodorowsky’s avant-garde direction delivers a singular visual experience, employing powerful symbolism and unconventional storytelling that pushes the limits of perception. ▸ The film’s complex allegorical narrative blends religion, politics, and art, provoking profound reflection. ▸ Striking production design and cinematography with vivid colors and bold compositions establish it as an iconic work in arthouse cinema.",
     "awards": "",
     "awards_en": ""
+  },
+  "the debut": {
+    "synopsis": "一位年轻导演在人生的关键时刻努力完成自己的首部作品，面对来自家庭、同行和自我怀疑的多重压力，逐渐寻找艺术与现实之间的平衡。这部电影聚焦创作者成长与身份认同的核心冲突。",
+    "synopsis_en": "A young filmmaker strives to complete their debut project amid mounting pressures from family, peers, and self-doubt. The film explores the protagonist’s journey to balance artistic ambition with real-world challenges and personal identity.",
+    "recommendation": "▸ 杰西·艾森伯格以独特视角展现幽默与现实交织，节奏紧凑，情感细腻。▸ 朱丽安·摩尔、保罗·吉亚玛提与哈莉·贝利等主演表现出色，角色层次丰富，互动自然。▸ 90%烂番茄高分反映出业内一致认可，兼具观众与评论人审美。",
+    "recommendation_en": "▸ Jesse Eisenberg brings a distinct blend of humor and realism with tight pacing and nuanced emotional undertones. ▸ Julianne Moore, Paul Giamatti, and Halle Bailey deliver standout performances, portraying complex, authentic characters. ▸ Its 90% Rotten Tomatoes score signals strong critical acclaim, appealing to both general audiences and cinephiles.",
+    "awards": "",
+    "awards_en": ""
+  },
+  "home alone": {
+    "synopsis": "小男孩凯文在圣诞节期间被家人意外遗忘在家，独自面对两名试图闯入的窃贼。他必须依靠自己的智慧和勇气保护家园，展开一场充满趣味和挑战的较量。本片为经典家庭喜剧系列第一部。",
+    "synopsis_en": "Young Kevin is accidentally left home alone during Christmas, forced to defend his house from two bumbling burglars. With wit and ingenuity, he faces a comedic battle to protect his home. This is the first installment of the iconic family comedy series.",
+    "recommendation": "▸ 麦考利·卡尔金的童星表演极具感染力，展现顽皮与聪明的双重魅力，使角色深入人心。▸ 导演克里斯·哥伦布巧妙把家庭温情与恶作剧喜剧融合，节奏明快，笑点密集。▸ 圣诞节氛围营造出温暖与幽默并存的观影体验，适合家庭观众共同感受节日情怀。",
+    "recommendation_en": "▸ Macaulay Culkin delivers an unforgettable performance, perfectly balancing mischievous charm and childlike intelligence. ▸ Director Chris Columbus skillfully blends family warmth with slapstick comedy, creating a fast-paced tone with frequent laughs. ▸ The festive Christmas setting enhances both the humor and emotional appeal, making it an ideal holiday film for families.",
+    "awards": "",
+    "awards_en": ""
+  },
+  "bff26 the italian job": {
+    "synopsis": "查理·克罗克刚出狱，就被卷入一场价值连城的黄金抢劫案。他需要带领一支各怀绝技的团队，在警察与黑帮的双重夹击下，设计出完美的伦敦劫案逃脱计划。",
+    "synopsis_en": "Freshly released from prison, Charlie Croker is tasked with leading a daring gold heist in Turin. Facing relentless police pursuit and criminal rivals, he must orchestrate a flawless getaway with his eccentric team.",
+    "recommendation": "▸ 迈克尔·凯恩在片中的幽默与气场成为经典银幕形象，团队成员性格鲜明，化学反应十足。▸ 坐落意大利街头的飙车追逐极具创意，迷你车追逐桥段开创动作片先河，至今仍被模仿。▸ 导演彼得·科林森以轻快节奏和英式幽默，将犯罪片与喜剧元素完美结合，令人耳目一新。",
+    "recommendation_en": "▸ Michael Caine delivers a charismatic and witty performance, with dynamic team chemistry that elevates the film’s appeal. ▸ The inventive Mini Cooper car chase through Turin’s streets set a new standard for action cinema and remains iconic. ▸ Director Peter Collinson fuses British humor with heist suspense, balancing lighthearted comedy with high-stakes tension in a uniquely stylish manner.",
+    "awards": "",
+    "awards_en": ""
+  },
+  "jodofest fando y lis": {
+    "synopsis": "一对恋人Fando和Lis踏上寻找传说中城市Tar的旅程，途中面临心理和情感的考验。影片通过荒诞与象征展现他们内心的挣扎和人性冲突，探索爱与自我救赎的主题。",
+    "synopsis_en": "Fando and Lis embark on a surreal journey to find the mythical city of Tar, facing intense psychological and emotional trials. The film uses symbolism and absurdity to explore their inner struggles and the nature of love and self-redemption.",
+    "recommendation": "▸ 导演亚历杭德罗·霍多罗夫斯基以超现实手法和强烈视觉风格营造独特氛围，打破传统叙事 ▸ 荒诞象征与心理探索交织，挑战观众对现实与幻想的界限 ▸ 影片在地下电影史上具有影响力，适合喜欢实验、先锋艺术的观众",
+    "recommendation_en": "▸ Alejandro Jodorowsky’s surrealist direction and striking visual style create a unique cinematic atmosphere, breaking conventional storytelling ▸ The film’s blend of absurd symbolism and psychological exploration challenges viewers’ perceptions of reality and fantasy ▸ Highly influential in underground cinema, ideal for fans of experimental and avant-garde art",
+    "awards": "",
+    "awards_en": ""
+  },
+  "e": {
+    "synopsis": "本片以纪录片形式展现伊丽莎白·霍姆斯与纳森·菲尔德合作的独特视角，探讨创业者在创新与道德困境中的挣扎，以及公众舆论对个人命运的影响。",
+    "synopsis_en": "This documentary follows Elizabeth Holmes and Nathan Fielder, exploring the dilemmas faced by entrepreneurs as they navigate the thin line between innovation and ethics, and how public scrutiny shapes their fate.",
+    "recommendation": "▸导演纳森·菲尔德与兰斯·奥本海姆以黑色幽默和冷静观察手法，重塑真实事件，带来独特视角。▸伊丽莎白·霍姆斯本人与阿曼达·塞弗里德同台，真实与表演交错，极具张力。▸影片在豆瓣与烂番茄均获高分，口碑出众。",
+    "recommendation_en": "▸ Directors Nathan Fielder and Lance Oppenheim employ a blend of dark humor and clinical observation, offering a fresh take on real events. ▸ The dynamic interplay between Elizabeth Holmes herself and Amanda Seyfried blurs the line between reality and performance. ▸ The film boasts high ratings on Douban and Rotten Tomatoes, signaling strong critical acclaim.",
+    "awards": "",
+    "awards_en": ""
   }
 }

@@ -8176,5 +8176,47 @@
     "url": "https://movie.douban.com/subject/1401905/",
     "title_cn": "圣山",
     "hot_comment": ""
+  },
+  "the debut": {
+    "score": 7.0,
+    "url": "https://movie.douban.com/subject/36907232/",
+    "title_cn": "首演",
+    "hot_comment": ""
+  },
+  "home alone": {
+    "score": 8.5,
+    "url": "https://movie.douban.com/subject/1293088/",
+    "title_cn": "小鬼当家",
+    "hot_comment": ""
+  },
+  "roman holiday": {
+    "score": 9.1,
+    "url": "https://movie.douban.com/subject/1293839/",
+    "title_cn": "罗马假日",
+    "hot_comment": ""
+  },
+  "bff26 the italian job": {
+    "score": 7.6,
+    "url": "https://movie.douban.com/subject/1301345/",
+    "title_cn": "偷天换日",
+    "hot_comment": ""
+  },
+  "jodofest fando y lis": {
+    "score": 7.8,
+    "url": "https://movie.douban.com/subject/1718176/",
+    "title_cn": "凡多和莉丝",
+    "hot_comment": ""
+  },
+  "e": {
+    "score": 7.5,
+    "url": "https://movie.douban.com/subject/37333254/",
+    "title_cn": "离心率",
+    "hot_comment": ""
+  },
+  "jodofest the rainbow thief director's cut": {
+    "score": 6.7,
+    "url": "https://movie.douban.com/subject/1437501/",
+    "title_cn": "彩虹大盗",
+    "hot_comment": ""
   }
 }
