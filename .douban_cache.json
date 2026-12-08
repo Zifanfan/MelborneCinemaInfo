@@ -1729,8 +1729,8 @@
   },
   "laputa castle in the sky": {
     "score": 9.2,
-    "url": "",
-    "title_cn": "",
+    "url": "https://movie.douban.com/subject/1291583/",
+    "title_cn": "天空之城",
     "hot_comment": ""
   },
   "port of shadows": {
@@ -8217,6 +8217,42 @@
     "score": 6.7,
     "url": "https://movie.douban.com/subject/1437501/",
     "title_cn": "彩虹大盗",
+    "hot_comment": ""
+  },
+  "the further mis-adventures of cliff booth": {
+    "score": 7.7,
+    "url": "https://movie.douban.com/subject/37296243/",
+    "title_cn": "克里夫·布斯的惊险再冒险",
+    "hot_comment": ""
+  },
+  "drax": {
+    "score": 6.8,
+    "url": "https://movie.douban.com/subject/38481597/",
+    "title_cn": "Drax",
+    "hot_comment": ""
+  },
+  "the muppet christmas carol": {
+    "score": 8.1,
+    "url": "https://movie.douban.com/subject/1296611/",
+    "title_cn": "圣诞欢歌",
+    "hot_comment": ""
+  },
+  "bonegilla - the migrants journey": {
+    "score": null,
+    "url": "https://movie.douban.com/subject/38911613/",
+    "title_cn": "博内吉拉：移民之旅",
+    "hot_comment": ""
+  },
+  "jodofest dance of reality": {
+    "score": 8.7,
+    "url": "https://movie.douban.com/subject/19955955/",
+    "title_cn": "现实之舞",
+    "hot_comment": ""
+  },
+  "psychomagic": {
+    "score": 7.8,
+    "url": "https://movie.douban.com/subject/34816836/",
+    "title_cn": "心理魔术，治愈的艺术",
     "hot_comment": ""
   }
 }
