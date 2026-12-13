@@ -8302,5 +8302,29 @@
     "url": "https://movie.douban.com/subject/1293297/",
     "title_cn": "孽扣",
     "hot_comment": ""
+  },
+  "die hard": {
+    "score": 8.2,
+    "url": "https://movie.douban.com/subject/1292697/",
+    "title_cn": "虎胆龙威",
+    "hot_comment": ""
+  },
+  "it's a wonderful life": {
+    "score": 9.2,
+    "url": "https://movie.douban.com/subject/1293749/",
+    "title_cn": "生活多美好",
+    "hot_comment": ""
+  },
+  "the santa clause": {
+    "score": 7.4,
+    "url": "https://movie.douban.com/subject/1295004/",
+    "title_cn": "圣诞老人",
+    "hot_comment": ""
+  },
+  "better tomorrow a": {
+    "score": 8.6,
+    "url": "https://movie.douban.com/subject/1297574/",
+    "title_cn": "英雄本色",
+    "hot_comment": ""
   }
 }
