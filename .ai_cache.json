@@ -6630,5 +6630,29 @@
     "recommendation_en": "▸ Todd Haynes masterfully recreates 1950s atmosphere with refined visuals and subtle storytelling. ▸ Cate Blanchett and Rooney Mara deliver powerful, nuanced performances that capture emotional complexity. ▸ The film’s exploration of female identity and LGBTQ+ desire is profound, breaking conventions and earning critical acclaim.",
     "awards": "2016奥斯卡最佳女主角、最佳女配角、最佳改编剧本等6项提名；2016戛纳电影节最佳女演员提名",
     "awards_en": "2016 Academy Award nominations for Best Actress, Best Supporting Actress, Best Adapted Screenplay (6 total); 2015 Cannes Best Actress nominee"
+  },
+  "star trek motion picture": {
+    "synopsis": "作为《星际迷航》系列的首部电影，企业号舰队在船长柯克的带领下，面对一个神秘且威胁地球的外星实体，团队成员需协力解决未知危机，探索人类与宇宙的边界。",
+    "synopsis_en": "As the first film in the Star Trek series, Captain Kirk leads the USS Enterprise crew to confront a mysterious extraterrestrial entity threatening Earth, forcing the team to work together and explore the limits of humanity and the universe.",
+    "recommendation": "▸ 经典科幻系列首次搬上大银幕，展现宏大宇宙设定和哲学思考，奠定后续作品基础。▸ 导演罗伯特·怀斯以精致的视效和沉稳节奏打造氛围，部分镜头极具未来感。▸ 威廉·夏特纳、伦纳德·尼莫伊等原班演员复现角色，粉丝情怀十足。",
+    "recommendation_en": "▸ The iconic sci-fi franchise makes its cinematic debut, presenting grand world-building and philosophical themes that set the tone for future installments. ▸ Director Robert Wise crafts a measured pace and atmospheric visuals, with some scenes showcasing futuristic design. ▸ Original cast members William Shatner and Leonard Nimoy reprise their roles, offering nostalgic appeal for fans.",
+    "awards": "1980奥斯卡最佳视觉效果、最佳艺术指导、最佳原创配乐提名",
+    "awards_en": "1980 Academy Award nominations for Best Visual Effects, Best Art Direction, and Best Original Score"
+  },
+  "generations": {
+    "synopsis": "《Generations》是星际迷航系列电影，讲述两代舰长在面对宇宙重大危机时联手应对，主角陷入道德和时间上的两难抉择，探索个人使命与牺牲之间的选择。",
+    "synopsis_en": "Generations, part of the Star Trek film series, brings together two legendary captains confronting a universe-threatening crisis. The protagonists struggle with ethical dilemmas and time, balancing personal sacrifice and duty without spoilers.",
+    "recommendation": "▸ 两代舰长帕特里克·斯图尔特与威廉·夏特纳首次同台，粉丝必看，角色互动极具化学反应。▸ 影片融合经典科幻与悬疑元素，导演大卫·卡森巧妙呈现时间与命运主题，视觉特效在当时极具创新。▸ 马尔科姆·麦克道威尔反派表现突出，推动剧情紧张感。",
+    "recommendation_en": "▸ Patrick Stewart and William Shatner meet onscreen for the first time, offering compelling chemistry and a landmark crossover for franchise fans. ▸ Director David Carson skillfully blends classic sci-fi and suspense, thematically exploring destiny and time; visual effects were innovative for the era. ▸ Malcolm McDowell delivers a strong antagonist performance, heightening tension and narrative drive.",
+    "awards": "",
+    "awards_en": ""
+  },
+  "the nightmare before christmas": {
+    "synopsis": "万圣镇的南瓜王杰克厌倦了单一的节日氛围，偶然闯入圣诞镇后产生了改变世界的念头。他试图将圣诞节引入自己的家乡，但由此引发了一系列意想不到的冲突与挑战。",
+    "synopsis_en": "Jack Skellington, the Pumpkin King of Halloween Town, grows weary of his routine and stumbles upon Christmas Town. Inspired, he attempts to bring Christmas to his own world, sparking unexpected complications and challenges.",
+    "recommendation": "▸蒂姆·伯顿的独特黑暗幻想风格，融合万圣节与圣诞节元素，营造出奇幻又温馨的氛围。▸定格动画技术精湛，角色形象与场景设计极具创意，视觉效果令人印象深刻。▸丹尼·艾夫曼配乐与歌曲贯穿全片，音乐与故事紧密结合，提升观感体验。",
+    "recommendation_en": "▸ Tim Burton’s signature dark fantasy style blends Halloween and Christmas, creating a whimsical yet touching atmosphere. ▸ Remarkable stop-motion animation showcases inventive character and set designs, delivering striking visual artistry. ▸ Danny Elfman’s original score and songs are deeply integrated, enhancing emotional resonance and storytelling.",
+    "awards": "",
+    "awards_en": ""
   }
 }

@@ -8338,5 +8338,41 @@
     "url": "https://movie.douban.com/subject/10757577/",
     "title_cn": "卡罗尔",
     "hot_comment": ""
+  },
+  "silent night deadly night": {
+    "score": 6.2,
+    "url": "https://movie.douban.com/subject/1947304/",
+    "title_cn": "平安夜，杀人夜",
+    "hot_comment": ""
+  },
+  "black christmas": {
+    "score": 6.4,
+    "url": "https://movie.douban.com/subject/1299646/",
+    "title_cn": "黑色圣诞节",
+    "hot_comment": ""
+  },
+  "star trek motion picture": {
+    "score": 7.8,
+    "url": "https://movie.douban.com/subject/1300089/",
+    "title_cn": "星际旅行1：无限太空",
+    "hot_comment": ""
+  },
+  "generations": {
+    "score": 8.0,
+    "url": "https://movie.douban.com/subject/37239486/",
+    "title_cn": "世代相承",
+    "hot_comment": ""
+  },
+  "the nightmare before christmas": {
+    "score": 8.2,
+    "url": "https://movie.douban.com/subject/1297131/",
+    "title_cn": "圣诞夜惊魂",
+    "hot_comment": ""
+  },
+  "the muppet": {
+    "score": 6.8,
+    "url": "https://movie.douban.com/subject/3014200/",
+    "title_cn": "布偶大电影",
+    "hot_comment": ""
   }
 }
