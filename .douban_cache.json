@@ -8398,5 +8398,17 @@
     "url": "https://movie.douban.com/subject/37487792/",
     "title_cn": "墨",
     "hot_comment": ""
+  },
+  "the angry birds movie 3": {
+    "score": 7.3,
+    "url": "https://movie.douban.com/subject/35060143/",
+    "title_cn": "愤怒的小鸟3",
+    "hot_comment": ""
+  },
+  "jumanji open world": {
+    "score": null,
+    "url": "https://movie.douban.com/subject/34927979/",
+    "title_cn": "勇敢者游戏3：失控世界",
+    "hot_comment": ""
   }
 }
