@@ -1562,7 +1562,7 @@
   "lawrence of arabia": {
     "score": 8.7,
     "url": "",
-    "title_cn": "",
+    "title_cn": "阿拉伯的劳伦斯",
     "hot_comment": ""
   },
   "fffa the holy boy": {
@@ -8421,6 +8421,12 @@
     "score": 8.6,
     "url": "https://movie.douban.com/subject/1295686/",
     "title_cn": "盗火线",
+    "hot_comment": ""
+  },
+  "ha-chan shake your booty": {
+    "score": 6.1,
+    "url": "https://movie.douban.com/subject/37226713/",
+    "title_cn": "小春，屁股摇起来！",
     "hot_comment": ""
   }
 }
