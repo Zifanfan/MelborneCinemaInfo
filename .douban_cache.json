@@ -8446,5 +8446,17 @@
     "url": "https://movie.douban.com/subject/1295399/",
     "title_cn": "七武士",
     "hot_comment": ""
+  },
+  "werwulf": {
+    "score": null,
+    "url": "https://movie.douban.com/subject/37212353/",
+    "title_cn": "狼人魔咒",
+    "hot_comment": ""
+  },
+  "the cat in the hat": {
+    "score": 7.3,
+    "url": "https://movie.douban.com/subject/23774856/",
+    "title_cn": "戴帽子的猫",
+    "hot_comment": ""
   }
 }
