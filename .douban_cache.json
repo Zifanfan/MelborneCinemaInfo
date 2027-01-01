@@ -8476,5 +8476,23 @@
     "url": "https://movie.douban.com/subject/37342630/",
     "title_cn": "突如其来",
     "hot_comment": ""
+  },
+  "paper tiger": {
+    "score": null,
+    "url": "https://movie.douban.com/subject/37100986/",
+    "title_cn": "纸老虎",
+    "hot_comment": ""
+  },
+  "artificial": {
+    "score": null,
+    "url": "https://movie.douban.com/subject/37378794/",
+    "title_cn": "人工智能",
+    "hot_comment": ""
+  },
+  "naked lunch": {
+    "score": 7.5,
+    "url": "https://movie.douban.com/subject/1298596/",
+    "title_cn": "裸体午餐",
+    "hot_comment": ""
   }
 }
